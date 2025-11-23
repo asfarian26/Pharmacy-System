@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart Page</title>
+
+<!-- Link to external CSS -->
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="banner">
+    <h1>Pharmacy.com</h1>
+</div>
+
+<h1 id="mycart">My Cart</h1>
+
+<div class="container">
+
+    <!-- CART ITEMS -->
+    <div class="cart-items">
+
+        <!-- Item 1 -->
+        <div class="cart-card">
+            <img class="productImg" src="icons/tablets.png" alt="flask icon">
+            <div class="cart-info">
+                <h3>Paracetamol 500mg</h3>
+                <div class="price">RM18.00</div>
+
+                <div class="quantity-control">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+
+                <div class="remove">Remove</div>
+            </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="cart-card">
+            <img class="productImg" src="icons/tablets.png" alt="tablet icon">
+
+            <div class="cart-info">
+                <h3>Activated Charcoal</h3>
+                <div class="price">RM8.00</div>
+
+                <div class="quantity-control">
+                    <button>-</button>
+                    <span>2</span>
+                    <button>+</button>
+                </div>
+
+                <div class="remove">Remove</div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="summary">
+        <h2>Order Summary</h2>
+
+        <div class="summary-item total">
+            <span>Total</span>
+            <span>RM18.00</span>
+        </div>
+
+        <a href="paymentMethod.html">
+        <button class="checkout-btn">Checkout</button>
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

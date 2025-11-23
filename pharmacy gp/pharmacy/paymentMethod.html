@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Payment Type</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f7f7f7;
+        padding: 40px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .payment-box {
+        width: 350px;
+    }
+
+    h3 {
+        font-size: 18px;
+        margin-bottom: 15px;
+        color: #333;
+    }
+
+    .payment-option {
+        border: 1px solid #ccc;
+        padding: 12px 15px;
+        border-radius: 5px;
+        display: flex;
+        align-items: center;
+        margin-bottom: 10px;
+        cursor: pointer;
+        background: #fff;
+        transition: 0.2s;
+    }
+
+    .payment-option:hover {
+        border-color: #d5235b;
+        background: #ffe8ef;
+    }
+
+    .payment-option img {
+        width: 35px;
+        margin-right: 12px;
+    }
+
+    .option-title {
+        font-weight: bold;
+        color: #333;
+    }
+
+    .divider {
+        text-align: center;
+        margin: 12px 0;
+        font-weight: bold;
+        color: #999;
+    }
+
+    /* Dropdown styling */
+    .bank-dropdown {
+        display: none;
+        margin-left: 15px;
+        margin-top: -5px;
+        margin-bottom: 10px;
+    }
+
+    .bank-dropdown a {
+        display: block;
+        padding: 8px 10px;
+        margin-top: 5px;
+        background: #ffffff;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        text-decoration: none;
+        color: #333;
+        transition: 0.2s;
+    }
+
+    .bank-dropdown a:hover {
+        background: #ffe8ef;
+        border-color: #d5235b;
+    }
+
+    .accepted {
+        margin-top: 20px;
+        font-size: 12px;
+        color: #666;
+    }
+
+    .accepted img {
+        width: 40px;
+        margin-right: 5px;
+        margin-top: 8px;
+    }
+
+    #payBtn {
+        width: 100%;
+        margin-top: 8px;
+        padding: 12px;
+        background: #ff4781;
+        color: #ffffff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    #payBtn:hover {
+        background: #d5235b;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="payment-box">
+
+    <h3>PAYMENT TYPE</h3>
+
+    <!-- Credit/Debit Card -->
+    <div class="payment-option">
+        <img src="https://cdn-icons-png.flaticon.com/512/633/633611.png">
+        <span class="option-title">ADD CREDIT/DEBIT CARD</span>
+    </div>
+
+    <div class="divider">OR</div>
+
+    <!-- Online Banking (Dropdown Toggle) -->
+    <div class="payment-option" onclick="toggleBanks()">
+        <img src="https://www.vectorise.net/forums/downloads/fpx-logo_7HR.jpg">
+        <span class="option-title">ONLINE BANKING (FPX)</span>
+    </div>
+
+    <!-- Bank Dropdown List -->
+    <div id="bankList" class="bank-dropdown">
+        <a href="https://www.maybank2u.com.my/mbb/m2u/common/M2ULogin.do?action=Login"><img src="https://upload.wikimedia.org/wikipedia/en/d/d7/Maybank_logo.svg" style="width:35px; margin-right:12px;">Maybank</a>
+        <a href="#"><img src="https://vectorseek.com/wp-content/uploads/2023/09/CIMB-Clicks-Logo-Vector.svg-.png" style="width:35px; margin-right:12px;">CIMB Bank</a>
+        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/RHB_Logo.svg" style="width:35px; margin-right:12px;">RHB Bank</a>
+        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/en/2/21/Public_Bank_Berhad_logo.svg" style="width:35px; margin-right:12px;">Public Bank</a>
+        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Hong-Leong-Bank_Logo_July_2017.png" style="width:35px; margin-right:12px;">Hong Leong Bank</a>
+        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/3/32/BANK_ISLAM_LOGO.jpg" alt="BANK ISLAM LOGO.jpg" style="width:35px; margin-right:12px;">Bank Islam</a>
+        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/ms/b/b4/BSN.png" style="width:35px; margin-right:12px;">BSN</a>
+        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/6/63/AFFIN_BANK_Logo_Full_Colour.png" style="width:35px; margin-right:12px;">Affin Bank</a>
+        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/en/a/a5/Bank_Rakyat_logo.png" style="width:35px; margin-right:12px;">Bank Rakyat</a>
+    </div>
+
+    <!-- Accepted Logos -->
+    <div class="accepted">
+        WE ACCEPT:
+        <br>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/MasterCard_Logo.svg">
+        <img src="https://www.vectorise.net/forums/downloads/fpx-logo_7HR.jpg">
+    </div>
+
+    <a href="Receipt.html">
+    <button id="payBtn">Pay Now</button></a>
+
+</div>
+<script src="js/scriptReceipt.js"></script>
+</body>
+</html>

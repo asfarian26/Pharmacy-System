@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine Receipt</title>
+    <link rel="stylesheet" href="styles.css">
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #f8dede, #d5235b);
+        margin: 0;
+        padding: 40px;
+    }
+
+    .container {
+        background: #ffffff;
+        width: 85%;
+        max-width: 1100px;
+        margin: auto;
+        display: flex;
+        gap: 50px;
+        padding: 50px;
+        border-radius: 20px;
+    }
+
+    .left-box {
+        width: 50%;
+    }
+
+    .left-box h1 {
+        margin-top: 0;
+        font-size: 28px;
+    }
+
+    .billing-info p {
+        margin: 4px 0;
+        color: #444;
+    }
+
+    .track-btn {
+        margin-top: 20px;
+        padding: 12px 25px;
+        background: #ff6f61;
+        color: #fff;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .track-btn:hover {
+        background: #ff523f;
+    }
+
+    .receipt {
+        width: 50%;
+        background: #fafafa;
+        padding: 30px;
+        border-radius: 15px;
+        border-top: 12px solid #efefef;
+    }
+
+    .item {
+        display: flex;
+        justify-content: space-between;
+        margin: 20px 0;
+    }
+
+    .item .name {
+        font-weight: bold;
+    }
+
+    .item .sub {
+        font-size: 13px;
+        color: #777;
+    }
+
+    .items-box {
+        max-height: 250px; /* adjust to fit your screen */
+        overflow-y: auto;
+        padding-right: 10px;
+    }
+
+
+    .total {
+        display: flex;
+        justify-content: space-between;
+        margin: 8px 0;
+    }
+
+    .final {
+        font-size: 18px;
+        margin-top: 10px;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left-box">
+        <h1>Thank you for your purchase!</h1>
+        <p>Your order will be processed soon. You will receive an update once your medicines are shipped.</p>
+
+        <h3>Billing Address</h3>
+        <div class="billing-info">
+            <p><strong>Name:</strong> John Smith</p>
+            <p><strong>Address:</strong> 44, jalan mat kilau 35/80, Alam Impian, Shah Alam, Selangor</p>
+            <p><strong>Phone:</strong> +60 12 3456 7890</p>
+            <p><strong>Email:</strong> johnsmith@email.com</p>
+        </div>
+
+        <button class="track-btn">Track Your Order</button>
+    </div>
+
+
+    <div class="receipt">
+        <h3>Order Summary</h3>
+
+        <div class="details">
+            <p><strong>Order Date:</strong> 08 Dec 2025</p>
+            <p><strong>Order Number:</strong> MED-458102</p>
+            <p><strong>Delivery:</strong> Standard Shipping</p>
+        </div>
+
+        <div class="items-box">
+
+            <div class="item">
+                <div>
+                    <p class="name">Paracetamol 500mg</p>
+                    <p class="sub">Pain relief tablets (Strip of 10)</p>
+                </div>
+                <p>RM10.00 ×2</p>
+            </div>
+
+            <div class="item">
+                <div>
+                    <p class="name">Cough Syrup – Honey & Lemon</p>
+                    <p class="sub">100ml Bottle</p>
+                </div>
+                <p>RM8.00</p>
+            </div>
+
+            <div class="item">
+                <div>
+                    <p class="name">Activated Charcoal 260mg</p>
+                    <p class="sub">100 Capsules (4gr)</p>
+                </div>
+                <p>RM8.00</p>
+            </div>
+
+            <hr> 
+                <div class="total"> 
+                    <p>Subtotal:</p> 
+                    <p>RM26.00</p> 
+                </div> 
+                
+                <div class="total"> 
+                    <p>Shipping:</p> 
+                    <p>RM4.00</p> 
+                </div> 
+
+                <div class="total final"> 
+                    <p><strong>Order Total:</strong></p> 
+                    <p><strong>RM30.00</strong></p> 
+                </div>
+            </hr> 
+        </div>
+    </div>
+</div>
+</body>
+</html>

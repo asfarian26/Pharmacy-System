@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sign Up Page</title>
+
+<style>
+    html, body {
+        margin: 0%;
+        width: 100%;
+        height:100%;
+    }
+
+    body {
+        background: linear-gradient(-45deg, #ee7752, #e73c7e, #d118e1, #161d81);
+        background-size: 400% 400%;
+        animation: gradient 15s ease infinite;
+    }
+
+    /* Gradient animation */
+    @keyframes gradient {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .signup-container {
+        width: 350px;
+        background: #fff;
+        padding: 40px 30px 30px 30px;
+        border-radius: 20px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        text-align: center;
+        align-items: center;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .icon-circle {
+        width: 80px;
+        height: 80px;
+        background: #ff2e4c;
+        border-radius: 50%;
+        position: absolute;
+        top: -40px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .icon-circle img {
+        width: 40px;
+        filter: brightness(0) invert(1);
+    }
+
+   .input-field {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 25px;
+        border: 1px solid #ccc;
+        background: #f2f2f2;
+        padding-left: 40px;
+        font-size: 15px;
+        box-sizing: border-box;
+    }
+
+    .input-group {
+        position: relative;
+    }
+
+    .input-icon {
+        position: absolute;
+        top: 50%;
+        left: 12px;
+        transform: translateY(-50%);
+        width: 20px;
+        opacity: 0.10;
+    }
+
+
+    .btn-signup {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 25px;
+        font-size: 16px;
+        background: #ff2e4c;
+        color: white;
+        cursor: pointer;
+        margin-top: 5px;
+    }
+
+    .btn-signup:hover {
+        background: #e32642;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="signup-container">
+
+    <!-- Red icon circle -->
+    <div class="icon-circle">
+        <img src="icons/Login Logo.png">
+    </div>
+
+    <div style="height: 30px;"></div>
+
+    <form>
+
+        <!-- Username -->
+        <div class="input-group">
+            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828506.png" class="input-icon">
+            <input type="text" class="input-field" placeholder="Username" required>
+        </div>
+
+        <!-- Email -->
+        <div class="input-group">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" class="input-icon">
+            <input type="text" class="input-field" placeholder="Email" required>
+        </div>
+
+        <!-- Password -->
+        <div class="input-group">
+            <img src="https://cdn-icons-png.flaticon.com/512/2913/2913145.png" class="input-icon">
+            <input type="password" class="input-field" placeholder="Password" required>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="input-group">
+            <img src="https://cdn-icons-png.flaticon.com/512/2913/2913145.png" class="input-icon">
+            <input type="password" class="input-field" placeholder="Confirm Password" required>
+        </div>
+
+        <!-- Phone Number -->
+        <div class="input-group">
+            <img src="https://cdn-icons-png.flaticon.com/512/724/724664.png" class="input-icon">
+            <input type="text" class="input-field" placeholder="Phone Number" required>
+        </div>
+
+                <!-- Address -->
+        <div class="input-group">
+            <img src="https://cdn-icons-png.flaticon.com/512/535/535239.png" class="input-icon">
+            <input type="text" class="input-field" placeholder="Address" required>
+        </div>
+
+       <button class="btn-signup" onclick="location.href='Login.html'">SIGN UP</button>
+
+
+    </form>
+</div>
+
+</body>
+</html>
